@@ -22,7 +22,6 @@ jobs:
         ruby:
           - "3.2"
           - "3.4"
-          - "3.5"
           - "4.0"
     steps:
       - uses: actions/checkout@v4.2.2
